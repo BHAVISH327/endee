@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pkl
+
+data/app.db
+data/uploads/
+data/*.tar
+
+.cursor/
+.DS_Store
+Thumbs.db
+
+# Avoid accidentally committing nested git metadata
+endee/.git/
+
+# Endee source tree is large and already lives in its own repo.
+# KnowledgeDock runs without it in embedded mode.
+endee/

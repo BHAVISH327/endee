@@ -1,0 +1,8 @@
+Endee quick notes:
+
+- Health endpoint: GET /api/v1/health
+- Create index: POST /api/v1/index/create with JSON {index_name, dim, space_type}
+- Insert vectors: POST /api/v1/index/{index}/vector/insert
+- Search: POST /api/v1/index/{index}/search with JSON {k, vector, filter}
+
+This app uses embeddings to do semantic search over uploaded PDFs/text.
